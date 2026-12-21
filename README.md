@@ -22,6 +22,8 @@ flowchart LR
   G -.-> L[(Audit log, OWASP-tagged)]
 ```
 
+[![PromptDefense-Gateway live demo](docs/screenshot.jpg)](https://promptdefense-gateway.vercel.app)
+
 ## What it defends (OWASP Top 10 for LLM Applications, 2025)
 
 | Risk | How the gateway handles it |

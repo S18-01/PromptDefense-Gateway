@@ -106,4 +106,4 @@ eval/                    datasets, held-out set, evaluator and RESULTS.md
 tests/                   end-to-end tests
 ```
 
-Built by **Siddharth Muragundla** · [Portfolio](https://siddharth-muragundla.vercel.app) · MIT License
+Built by **Siddharth Muragundla** · [Portfolio](https://siddharth-muragundla.vercel.app)
